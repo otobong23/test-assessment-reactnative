@@ -10,6 +10,7 @@ import { usePushNotifications } from '@/hooks/usePushNotification'
 const index = () => {
   const router = useRouter()
   const { expoPushToken, notification } = usePushNotifications()
+  const data = JSON.stringify(notification, undefined, 2)
   return (
     <ParallaxScrollView
       headerBackgroundColor={{ light: '#D0D0D0', dark: '#353636' }}
@@ -21,6 +22,12 @@ const index = () => {
           style={styles.headerImage}
         />
       }>
+
+        <View>
+          <Text>notification: {data ?? 'null'}</Text>
+          <Text>expoPushToken: {expoPushToken?.data ?? 'null'}</Text>
+        </View>
+        
       <ThemedView style={styles.titleContainer}>
         <ThemedText type="title">Home Screen</ThemedText>
       </ThemedView>
