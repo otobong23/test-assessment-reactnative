@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "787968276727",
+    "project_id": "expopushnotification-9c12f",
+    "storage_bucket": "expopushnotification-9c12f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:787968276727:android:aaab39743103f097eefbf2",
+        "android_client_info": {
+          "package_name": "com.otobong.testapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDWNxD9JZYogEEa_BejREViIx_kHDdxDk8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
